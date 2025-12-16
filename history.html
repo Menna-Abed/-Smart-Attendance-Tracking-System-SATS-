@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SATS - History</title>
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+      <div class="logo">
+        <i class="fi fi-sr-bookmark"></i> SATS | New Mansoura University
+      </div>
+      <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register</a>
+          <a href="checkin.html">Check In</a>
+          <a href="history.html" class="active">History</a>
+          <a href="calendar.html">Calendar</a>
+          <a href="contact.html">Contact</a>
+      </div>
+  </nav>
+  <!-- ATTENDANCE HISTORY -->
+  <main class="container">
+    <section class="card">
+      <h2>Attendance History (Session)</h2>
+      <p id="historyUser" class="muted"></p>
+
+      <table class="history-table" id="historyTable">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Class Code</th>
+            <th>Lecture Topic</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div style="margin-top:12px; text-align:center;">
+        <button id="clearHistory" class="btn-outline">Clear My Records</button>
+      </div>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

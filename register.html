@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SATS - Register</title>
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <i class="fi fi-sr-bookmark"></i> SATS | New Mansoura University
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="checkin.html">Check In</a>
+      <a href="history.html">History</a>
+      <a href="calendar.html">Calendar</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- REGISTER FORM -->
+  <main class="container">
+    <section class="card form-card">
+      <h2><center> Student Registration </center></h2>
+      <form id="registerForm">
+        <label for="r_name">Full Name</label>
+        <input type="text" id="r_name" required placeholder="Full Name">
+
+        <label for="r_sid">Student ID</label>
+        <input type="text" id="r_sid" required placeholder="Student ID">
+
+        <label for="r_email">Email</label>
+        <input type="email" id="r_email" required placeholder="Email">
+
+        <label for="r_pass">Password</label>
+        <input type="password" id="r_pass" required placeholder="Create password">
+
+        <hr style="margin-top :16px">
+
+        <h3 style="margin-bottom:8px">Add Courses </h3>
+        <div id="courseAdder">
+          <label>Course Name</label>
+          <input type="text" id="course_name" placeholder="e.g.Web Development">
+
+          <label>Class Code</label>
+          <input type="text" id="course_code" placeholder="e.g. CS201-Lec1">
+
+          <label>Day of week</label>
+          <select id="course_day">
+            <option value="Sat">Saturday</option>
+            <option value="Sun">Sunday</option>
+            <option value="Mon">Monday</option>
+            <option value="Tue">Tuesday</option>
+            <option value="Wed">Wednesday</option>
+            <option value="Thu">Thursday</option>
+            <option value="Fri">Friday</option>
+           
+          </select>
+
+          <label>Time</label>
+          <input type="time" id="course_time">
+
+          <div class="form-row" >
+            <button type="button" id="addCourseBtn" class="btn-outline">Add Course</button>
+            <button type="button" id="clearCoursesBtn" class="btn-outline">Clear List</button>
+          </div>
+        </div>
+
+        <div style="margin-top:12px">
+          <h4>Your Courses</h4>
+          <ul id="courseList" style="list-style:none;padding-left:0;margin-top:8px "></ul> 
+        </div>
+        <div class="form-row" >
+          <button type="submit" class="btn">Register</button>
+          <button type="button" id="gotoCheckin" class="btn-outline" onclick="window.location.href='checkin.html'">Go to Check-in</button>
+        </div>
+        <p id="registerMsg" class="muted" style="text-align: center; margin-top:30px;"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

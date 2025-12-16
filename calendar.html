@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SATS - Calendar</title>
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+      <div class="logo">
+        <i class="fi fi-sr-bookmark"></i> SATS | New Mansoura University
+      </div>
+
+      <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register</a>
+          <a href="checkin.html">Check In</a>
+          <a href="history.html">History</a>
+          <a href="calendar.html" class="active">Calendar</a>
+          <a href="contact.html">Contact</a>
+      </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <section class="calendar-section">
+      <h1 class="calendar-title">Attendance Calendar</h1>
+      <p class="calendar-subtitle">Visual overview of your attendance records organized by date</p>
+      
+      <!-- Calendar Controls -->
+      <div class="calendar-controls">
+          <button id="prevMonth" class="btn-nav">← Previous Month</button>
+          <h2 id="currentMonth" class="current-month"></h2>
+          <button id="nextMonth" class="btn-nav">Next Month →</button>
+      </div>
+      
+      <!-- Calendar Grid -->
+      <div class="calendar" id="calendarGrid"></div>
+      
+      <!-- Legend -->
+      <div class="legend">
+          <h3>Legend:</h3>
+          <div class="legend-item">
+              <span class="legend-box present"></span>
+              <span> Present</span>
+          </div>
+          <div class="legend-item">
+              <span class="legend-box absent"></span>
+              <span> Absent</span>
+          </div>
+          <div class="legend-item">
+              <span class="legend-box today"></span>
+              <span> Today</span>
+          </div>
+      </div>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

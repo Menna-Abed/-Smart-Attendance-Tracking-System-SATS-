@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SATS - Check-in</title>
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <i class="fi fi-sr-bookmark"></i> SATS | New Mansoura University
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="checkin.html" class="active">Check In</a>
+      <a href="history.html">History</a>
+      <a href="calendar.html">Calendar</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- CHECK-IN FORM -->
+  <main class="container">
+    <section class="card form-card">
+      <h2><center>Welcome! Check In to Your Class</center></h2>
+      <p id="currentUserInfo" class="muted">You are not registered. Please register first.</p>
+
+      <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 20px; border-left: 4px solid #2E3A59;">
+        <strong>Important:</strong> You can only check in during or within 15 minutes after your lecture starts.
+        If you arrive more than 15 minutes late, you will be marked as Absent.
+        You cannot check in for lectures that haven't started yet.
+      </div>
+
+      <form id="checkForm" style="margin-top:12px;">
+        <label for="class_code">Select Course (Class Code)</label>
+        <select id="class_code" required>
+          <option value="">-- Select Course --</option>
+        </select>
+
+        <label for="security_q">Smart security question (optional)</label>
+        <input type="text" id="security_q" placeholder="What is today's lecture topic?">
+
+        <div class="form-row" >
+          <button type="submit" class="btn">Check In</button>
+          <button type="button" id="viewHistoryBtn" class="btn-outline">View History</button>
+        </div>
+      </form>
+
+      <p id="checkMsg" class="muted" style="text-align: center; margin-top:30px;" ></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
